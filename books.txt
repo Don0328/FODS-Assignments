@@ -1,0 +1,3 @@
+Python Basics
+AI Fundamentals
+Data Science

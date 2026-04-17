@@ -1,0 +1,6 @@
+height,weight,age,gender,BMI,Health_Status
+1.75,70,25,Male,228571.43,Critical health condition
+1.6,50,22,Female,195312.5,Critical health condition
+1.8,95,35,Male,293209.88,Critical health condition
+1.55,80,45,Female,332986.47,Critical health condition
+1.7,65,30,Male,224913.49,Critical health condition
